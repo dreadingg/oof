@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <button onclick="openInBlank('https://numbertheoryapp1.z13.web.core.windows.net/math.svg')">Open Site</button>
+
+  <script>
+    function openInBlank(url) {
+      const win = window.open("", "_blank");
+      if (!win) return;
+
+      win.document.body.style.margin = "0";
+      win.document.body.style.height = "100vh";
+
+      const iframe = win.document.createElement("iframe");
+      iframe.src = url;
+      iframe.style.border = "none";
+      iframe.style.width = "100%";
+      iframe.style.height = "100%";
+      iframe.style.margin = "0";
+
+      win.document.body.appendChild(iframe);
+    }
+  </script>
+</body>
+</html>
+
